@@ -1,4 +1,3 @@
-コンテンツはユーザーが作成したもので、未検証です。
 import { useState, useCallback, useMemo, memo } from "react";
 
 const TIERS = ["デフォルト","ゴールド","ダイヤモンド","レインボー","ベスカー"];
